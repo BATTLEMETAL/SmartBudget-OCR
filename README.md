@@ -3,7 +3,7 @@
 [![Android](https://img.shields.io/badge/Android-SDK%2034-3DDC84?logo=android&logoColor=white)](./app/build.gradle.kts)
 [![Java](https://img.shields.io/badge/Java-17+-ED8B00?logo=openjdk&logoColor=white)](./app/src/main/java)
 [![ML Kit](https://img.shields.io/badge/ML%20Kit-OCR-4285F4?logo=google&logoColor=white)](./app/build.gradle.kts)
-[![Room](https://img.shields.io/badge/Room-Database-4479A1)](./app/src/main/java/com/example/smartbudget/data)
+[![Room](https://img.shields.io/badge/Room-Database-4479A1)](./app/src/main/java/com/example/cashmeinv3)
 [![Status](https://img.shields.io/badge/Status-B.Eng.%20Thesis-purple)](.)
 
 > **B.Eng. thesis project** — WSB University, Engineering of Mobile Applications.  
